@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primaryDark: #1f1402;
+  --color-primary: #f59e0b;
+  --color-primary2: #00336625;
+  --color-primary3: #00336655;
+  --color-secondary: #1f2933;
+  --color-secondary2: #1f293325;
+  --color-secondary3: #1f293355;
+  --color-accent: #FFB400;
+  --color-accent2: #FFB40025;
+  --color-accent3: #FFB40055;
+  --color-background: rgba(255, 255, 255, 0.65);
+  --color-background-off: #f5f5f5;
+  --color-muted: #b9a47a;
+  --color-card: rgba(255, 255, 255, 0.85);
+  --color-card-hover: #ffffff;
+  --color-success: #4caf72;
+  --color-failure: #d9665b;
+  --color-shadow: rgba(0, 0, 0, 0.08);
+
+  --color-foreground: rgba(255, 255, 255, 0.7);
+  --color-highlight: #fff1cc;
+  --color-dark-background: #1f1402;
+  --color-dark-foreground: #40300d;
+  --color-dark-input: #2C3E50;
+  --color-dark-accent: #667085;
+  --color-primaryTextDark: #ffffff;
+  --color-text-heading: #6b7280;
+  --color-text: #1f2933;
+  --color-text2: #6b7280;
+  --color-disabledText: #b9a47a;
+  --color-icon: #b09a55;
+  --color-whiteText: #f5f9fc;
+  --color-secText: #fde68a;
+  --color-border: #ffffff;
+  --color-border-subtle: #f5ebd4;
+  --color-input: rgba(255, 255, 255, 0.7);
+  --color-focus: #fff1cc;
+  --color-inputBorder: rgba(255, 255, 255);;
+}
